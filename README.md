@@ -4,6 +4,12 @@ Use your ChatGPT subscription as an `openai-codex` model provider in DeepSeek Ha
 
 English | [中文](docs/README.zh.md)
 
+## About this fork
+
+This fork adds an explicit, default-off **Daybreak Blue** opt-in to upstream Codex Connect. You can enable it from the OpenAI-Codex Models card or Codex Connect capability settings. When enabled, eligible ChatGPT Codex Responses requests include `access_programs.cyber: daybreak_blue`; OpenAI still controls account and model eligibility, and rejected requests do not silently fall back to Standard.
+
+The fork otherwise follows upstream Codex Connect behavior and preserves its authentication, permission, and safety boundaries.
+
 ## Quick start
 
 ### 1. Install

@@ -4,6 +4,12 @@
 
 [English](../README.md) | 中文
 
+## 关于此分叉
+
+此分叉在上游 Codex Connect 的基础上增加了明确且默认关闭的 **Daybreak Blue** 开关。你可以在 OpenAI-Codex 模型卡片或 Codex Connect 能力设置中启用它。启用后，符合条件的 ChatGPT Codex Responses 请求会包含 `access_programs.cyber: daybreak_blue`；账户和模型资格仍由 OpenAI 决定，被拒绝的请求不会静默回退到 Standard。
+
+除此之外，此分叉遵循上游 Codex Connect 的行为，并保留原有的身份验证、权限和安全边界。
+
 ## 快速开始
 
 ### 1. 安装
